@@ -118,7 +118,7 @@ st.set_page_config(
     layout="centered",
 )
 
-st.title("🎼 Automatic Instrument Recognition")
+st.title("Automatic Instrument Recognition")
 st.markdown(
     "Upload a short audio clip and the model will identify which musical instruments "
     "are present. Trained on the **IRMAS dataset** using a ResNet-18 CNN on mel-spectrograms."
